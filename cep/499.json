@@ -1,0 +1,20 @@
+{
+"49900000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Propriá","uf":"SE","codigo_ibge":"2805703"},
+"49910000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Telha","uf":"SE","codigo_ibge":"2807303"},
+"49920000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Amparo do São Francisco","uf":"SE","codigo_ibge":"2800100"},
+"49930000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cedro de São João","uf":"SE","codigo_ibge":"2801603"},
+"49940000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Malhada dos Bois","uf":"SE","codigo_ibge":"2803807"},
+"49945000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São Francisco","uf":"SE","codigo_ibge":"2806909"},
+"49950000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Japoatã","uf":"SE","codigo_ibge":"2803401"},
+"49960000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Japaratuba","uf":"SE","codigo_ibge":"2803302"},
+"49970000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Pacatuba","uf":"SE","codigo_ibge":"2804904"},
+"49970959":{"tipo_logradouro":"RODOVIA","logradouro":"SE-439","complemento":"","bairro":"ALAGOINHA","municipio":"Pacatuba","uf":"SE","codigo_ibge":"2804904"},
+"49970970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Pacatuba","uf":"SE","codigo_ibge":"2804904"},
+"49980000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Neópolis","uf":"SE","codigo_ibge":"2804409"},
+"49980959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Neópolis","uf":"SE","codigo_ibge":"2804409"},
+"49980970":{"tipo_logradouro":"RODOVIA","logradouro":"SE-200","complemento":"","bairro":"SANTO ANTONIO","municipio":"Neópolis","uf":"SE","codigo_ibge":"2804409"},
+"49985000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Santana do São Francisco","uf":"SE","codigo_ibge":"2806404"},
+"49990000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Ilha das Flores","uf":"SE","codigo_ibge":"2802700"},
+"49990970":{"tipo_logradouro":"ESTRADA","logradouro":"PARA CABACEIROS","complemento":"","bairro":"CABACEIROS","municipio":"Ilha das Flores","uf":"SE","codigo_ibge":"2802700"},
+"49995000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Brejo Grande","uf":"SE","codigo_ibge":"2800704"}
+}

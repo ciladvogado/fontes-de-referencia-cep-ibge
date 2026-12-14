@@ -1,0 +1,16 @@
+{
+"48300000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Conde","uf":"BA","codigo_ibge":"2908606"},
+"48310000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Jandaíra","uf":"BA","codigo_ibge":"2917904"},
+"48325000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"MANGUE SECO","municipio":"Jandaíra","uf":"BA","codigo_ibge":"2917904"},
+"48330000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Rio Real","uf":"BA","codigo_ibge":"2927002"},
+"48330959":{"tipo_logradouro":"ESTRADA","logradouro":"MATA VERDE","complemento":"","bairro":"MATA VERDE","municipio":"Rio Real","uf":"BA","codigo_ibge":"2927002"},
+"48330970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Rio Real","uf":"BA","codigo_ibge":"2927002"},
+"48350000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Aporá","uf":"BA","codigo_ibge":"2901908"},
+"48355000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Aporá","uf":"BA","codigo_ibge":"2901908"},
+"48360000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Acajutiba","uf":"BA","codigo_ibge":"2900306"},
+"48370000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Esplanada","uf":"BA","codigo_ibge":"2910602"},
+"48370959":{"tipo_logradouro":"ESTRADA","logradouro":"CORTE GRANDE","complemento":"","bairro":"FAZENDA CORTE GRANDE","municipio":"Esplanada","uf":"BA","codigo_ibge":"2910602"},
+"48380000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"MATA","municipio":"Esplanada","uf":"BA","codigo_ibge":"2910602"},
+"48390000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cardeal da Silva","uf":"BA","codigo_ibge":"2907004"},
+"48390990":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"ENTRE RIOS","municipio":"Cardeal da Silva","uf":"BA","codigo_ibge":"2907004"}
+}

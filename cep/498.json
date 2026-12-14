@@ -1,0 +1,15 @@
+{
+"49800000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Porto da Folha","uf":"SE","codigo_ibge":"2805604"},
+"49810000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Poço Redondo","uf":"SE","codigo_ibge":"2805406"},
+"49810959":{"tipo_logradouro":"ESTRADA","logradouro":"BOM SUCESSO","complemento":"","bairro":"PA LAGOA DA AREA","municipio":"Poço Redondo","uf":"SE","codigo_ibge":"2805406"},
+"49810970":{"tipo_logradouro":"ESTRADA","logradouro":"CAPIM GROSSO","complemento":"","bairro":"PIA DA BARRIGUDA","municipio":"Poço Redondo","uf":"SE","codigo_ibge":"2805406"},
+"49820000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Canindé de São Francisco","uf":"SE","codigo_ibge":"2801207"},
+"49820970":{"tipo_logradouro":"","logradouro":"ASSENTAMENTO MANOEL DIONIZIO CRUZ","complemento":"","bairro":"QUIXABEIRA","municipio":"Canindé de São Francisco","uf":"SE","codigo_ibge":"2801207"},
+"49830000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Gararu","uf":"SE","codigo_ibge":"2802403"},
+"49835000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Gararu","uf":"SE","codigo_ibge":"2802403"},
+"49860000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Graccho Cardoso","uf":"SE","codigo_ibge":"2802601"},
+"49870000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Itabi","uf":"SE","codigo_ibge":"2803104"},
+"49870970":{"tipo_logradouro":"ESTRADA","logradouro":"PARA O POVOADO BOA HORA","complemento":"","bairro":"BOA HORA","municipio":"Itabi","uf":"SE","codigo_ibge":"2803104"},
+"49880000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Canhoba","uf":"SE","codigo_ibge":"2801108"},
+"49890000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Nossa Senhora de Lourdes","uf":"SE","codigo_ibge":"2804706"}
+}

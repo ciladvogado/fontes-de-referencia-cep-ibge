@@ -1,0 +1,23 @@
+{
+"48800000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Monte Santo","uf":"BA","codigo_ibge":"2921500"},
+"48800970":{"tipo_logradouro":"ESTRADA","logradouro":"JARDIM AMALHADOR","complemento":"","bairro":"LAGOA DA ILHA","municipio":"Monte Santo","uf":"BA","codigo_ibge":"2921500"},
+"48830000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Quijingue","uf":"BA","codigo_ibge":"2925907"},
+"48830970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Quijingue","uf":"BA","codigo_ibge":"2925907"},
+"48832000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Quijingue","uf":"BA","codigo_ibge":"2925907"},
+"48840000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cansanção","uf":"BA","codigo_ibge":"2906808"},
+"48840959":{"tipo_logradouro":"","logradouro":"ASSENTAMENTO NVA VIDA","complemento":"","bairro":"ASSENTAMENTO NOVA VIDA","municipio":"Cansanção","uf":"BA","codigo_ibge":"2906808"},
+"48850000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Itiúba","uf":"BA","codigo_ibge":"2917003"},
+"48859000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Itiúba","uf":"BA","codigo_ibge":"2917003"},
+"48860000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Queimadas","uf":"BA","codigo_ibge":"2925808"},
+"48860970":{"tipo_logradouro":"ESTRADA","logradouro":"CORONEL JOAO BORGES A QUEIMADAS","complemento":"","bairro":"RIACHO","municipio":"Queimadas","uf":"BA","codigo_ibge":"2925808"},
+"48870000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Nordestina","uf":"BA","codigo_ibge":"2922656"},
+"48870959":{"tipo_logradouro":"","logradouro":"ASSENTAMENTO MARIO FILHO","complemento":"","bairro":"FAZENDA SAO PEDRO","municipio":"Nordestina","uf":"BA","codigo_ibge":"2922656"},
+"48870970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"ALTO BONITO","municipio":"Nordestina","uf":"BA","codigo_ibge":"2922656"},
+"48880000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Santaluz","uf":"BA","codigo_ibge":"2928000"},
+"48880959":{"tipo_logradouro":"","logradouro":"POVOADO REGEITO","complemento":"","bairro":"REJEITO","municipio":"Santaluz","uf":"BA","codigo_ibge":"2928000"},
+"48890000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Valente","uf":"BA","codigo_ibge":"2933000"},
+"48890970":{"tipo_logradouro":"ESTRADA","logradouro":"FOGADOR","complemento":"","bairro":"ROCA","municipio":"Valente","uf":"BA","codigo_ibge":"2933000"},
+"48890990":{"tipo_logradouro":"PRACA","logradouro":"DA MATRIZ","complemento":"","bairro":"QUEIMADA DO CURRAL","municipio":"Valente","uf":"BA","codigo_ibge":"2933000"},
+"48895000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São Domingos","uf":"BA","codigo_ibge":"2928950"},
+"48895959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São Domingos","uf":"BA","codigo_ibge":"2928950"}
+}

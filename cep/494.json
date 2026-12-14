@@ -1,0 +1,8 @@
+{
+"49400000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Lagarto","uf":"SE","codigo_ibge":"2803500"},
+"49400959":{"tipo_logradouro":"ESTRADA","logradouro":"FAZENDA MIRANDA","complemento":"","bairro":"PURURUCA","municipio":"Lagarto","uf":"SE","codigo_ibge":"2803500"},
+"49480000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Simão Dias","uf":"SE","codigo_ibge":"2807105"},
+"49480970":{"tipo_logradouro":"ESTRADA","logradouro":"DO MATOSO","complemento":"","bairro":"FLORESTA","municipio":"Simão Dias","uf":"SE","codigo_ibge":"2807105"},
+"49490000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Poço Verde","uf":"SE","codigo_ibge":"2805505"},
+"49490970":{"tipo_logradouro":"","logradouro":"LUGAREJO CABECA VERMELHA","complemento":"","bairro":"FAZENDA CABECA","municipio":"Poço Verde","uf":"SE","codigo_ibge":"2805505"}
+}

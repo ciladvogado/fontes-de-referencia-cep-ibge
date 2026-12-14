@@ -1,0 +1,12 @@
+{
+"47200000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Remanso","uf":"BA","codigo_ibge":"2926004"},
+"47220000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Campo Alegre de Lourdes","uf":"BA","codigo_ibge":"2905909"},
+"47220970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Campo Alegre de Lourdes","uf":"BA","codigo_ibge":"2905909"},
+"47230000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Campo Alegre de Lourdes","uf":"BA","codigo_ibge":"2905909"},
+"47230970":{"tipo_logradouro":"ESTRADA","logradouro":"BARRO VERMELHO","complemento":"","bairro":"BARRO VERMELHO","municipio":"Campo Alegre de Lourdes","uf":"BA","codigo_ibge":"2905909"},
+"47240000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Pilão Arcado","uf":"BA","codigo_ibge":"2924405"},
+"47240959":{"tipo_logradouro":"ACESSO","logradouro":"PARA POVOADO LAGO DO DEMETRE","complemento":"","bairro":"PILAO ARCADO","municipio":"Pilão Arcado","uf":"BA","codigo_ibge":"2924405"},
+"47240970":{"tipo_logradouro":"ESTRADA","logradouro":"PARA BREJO DO ZACARIAS","complemento":"","bairro":"SIBIRINO","municipio":"Pilão Arcado","uf":"BA","codigo_ibge":"2924405"},
+"47260000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Pilão Arcado","uf":"BA","codigo_ibge":"2924405"},
+"47270000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"VILA SALDANHA MARINHO","municipio":"Pilão Arcado","uf":"BA","codigo_ibge":"2924405"}
+}
