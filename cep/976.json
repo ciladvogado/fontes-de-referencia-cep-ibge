@@ -1,0 +1,21 @@
+{
+"97610000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São Francisco de Assis","uf":"RS","codigo_ibge":"4318101"},
+"97610970":{"tipo_logradouro":"ESTRADA","logradouro":"RS-377","complemento":"","bairro":"RINCAO DOS LUZES","municipio":"São Francisco de Assis","uf":"RS","codigo_ibge":"4318101"},
+"97640000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Manoel Viana","uf":"RS","codigo_ibge":"4311759"},
+"97644000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Manoel Viana","uf":"RS","codigo_ibge":"4311759"},
+"97645000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Maçambará","uf":"RS","codigo_ibge":"4311718"},
+"97647000":{"tipo_logradouro":"ESTRADA","logradouro":"MA-101","complemento":"","bairro":"BORORE","municipio":"Maçambará","uf":"RS","codigo_ibge":"4311718"},
+"97648000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"SOBRADINHO","municipio":"Maçambará","uf":"RS","codigo_ibge":"4311718"},
+"97649000":{"tipo_logradouro":"ESTRADA","logradouro":"MARECHAL ROMDON","complemento":"","bairro":"PUITA","municipio":"Maçambará","uf":"RS","codigo_ibge":"4311718"},
+"97650000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Itaqui","uf":"RS","codigo_ibge":"4310603"},
+"97660000":{"tipo_logradouro":"ESTRADA","logradouro":"DA CAIXA DAGUA","complemento":"","bairro":"ITAO","municipio":"Itaqui","uf":"RS","codigo_ibge":"4310603"},
+"97665000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Itaqui","uf":"RS","codigo_ibge":"4310603"},
+"97667000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"ITAO","municipio":"Itaqui","uf":"RS","codigo_ibge":"4310603"},
+"97670000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São Borja","uf":"RS","codigo_ibge":"4318002"},
+"97670977":{"tipo_logradouro":"ESTRADA","logradouro":"DOS CHUQUEL","complemento":"","bairro":"SAMBURA","municipio":"São Borja","uf":"RS","codigo_ibge":"4318002"},
+"97685000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Itacurubi","uf":"RS","codigo_ibge":"4310553"},
+"97685959":{"tipo_logradouro":"ESTRADA","logradouro":"ITACURUBI SANTIAGO","complemento":"","bairro":"PARAISO","municipio":"Itacurubi","uf":"RS","codigo_ibge":"4310553"},
+"97685970":{"tipo_logradouro":"ESTRADA","logradouro":"CORREAS","complemento":"","bairro":"RINCAO DOS CORREIAS","municipio":"Itacurubi","uf":"RS","codigo_ibge":"4310553"},
+"97690000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Garruchos","uf":"RS","codigo_ibge":"4308656"},
+"97690975":{"tipo_logradouro":"ESTRADA","logradouro":"SAO JOSE VELHO","complemento":"","bairro":"SAO JOSE","municipio":"Garruchos","uf":"RS","codigo_ibge":"4308656"}
+}

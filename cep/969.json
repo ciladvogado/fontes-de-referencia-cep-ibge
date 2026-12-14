@@ -1,0 +1,22 @@
+{
+"96900000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Sobradinho","uf":"RS","codigo_ibge":"4320701"},
+"96908000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Passa Sete","uf":"RS","codigo_ibge":"4314068"},
+"96909700":{"tipo_logradouro":"ESTRADA","logradouro":"CABICEIRA DO PASSA SETE","complemento":"","bairro":"CERRO DA FIGUEIRA","municipio":"Passa Sete","uf":"RS","codigo_ibge":"4314068"},
+"96910000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Segredo","uf":"RS","codigo_ibge":"4320263"},
+"96912000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"BELA VISTA","municipio":"Segredo","uf":"RS","codigo_ibge":"4320263"},
+"96913000":{"tipo_logradouro":"RUA","logradouro":"JOSE PAVANATTO","complemento":"","bairro":"SERRINHA VELHA","municipio":"Segredo","uf":"RS","codigo_ibge":"4320263"},
+"96915000":{"tipo_logradouro":"AVENIDA","logradouro":"OTTMAR VON BOROWSKY","complemento":"","bairro":"TAMANDUA","municipio":"Segredo","uf":"RS","codigo_ibge":"4320263"},
+"96920000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Lagoa Bonita do Sul","uf":"RS","codigo_ibge":"4311239"},
+"96925000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Ibarama","uf":"RS","codigo_ibge":"4309753"},
+"96930000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Candelária","uf":"RS","codigo_ibge":"4304200"},
+"96930970":{"tipo_logradouro":"ESTRADA","logradouro":"DE CORTADINHO","complemento":"","bairro":"CORTADINHO","municipio":"Candelária","uf":"RS","codigo_ibge":"4304200"},
+"96935000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Candelária","uf":"RS","codigo_ibge":"4304200"},
+"96950000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Arroio do Tigre","uf":"RS","codigo_ibge":"4301206"},
+"96950970":{"tipo_logradouro":"RUA","logradouro":"PRESIDENTE CASTELO BRANCO","complemento":"","bairro":"CENTRO","municipio":"Arroio do Tigre","uf":"RS","codigo_ibge":"4301206"},
+"96953000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Arroio do Tigre","uf":"RS","codigo_ibge":"4301206"},
+"96955000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Arroio do Tigre","uf":"RS","codigo_ibge":"4301206"},
+"96959000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Arroio do Tigre","uf":"RS","codigo_ibge":"4301206"},
+"96990000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Estrela Velha","uf":"RS","codigo_ibge":"4307815"},
+"96995971":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Estrela Velha","uf":"RS","codigo_ibge":"4307815"},
+"96999000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Estrela Velha","uf":"RS","codigo_ibge":"4307815"}
+}

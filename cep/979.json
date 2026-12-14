@@ -1,0 +1,17 @@
+{
+"97900000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cerro Largo","uf":"RS","codigo_ibge":"4305207"},
+"97920000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São Pedro do Butiá","uf":"RS","codigo_ibge":"4319372"},
+"97930000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Caibaté","uf":"RS","codigo_ibge":"4303301"},
+"97930970":{"tipo_logradouro":"RODOVIA","logradouro":"RS-536","complemento":"","bairro":"LINHA CAARO","municipio":"Caibaté","uf":"RS","codigo_ibge":"4303301"},
+"97935000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Mato Queimado","uf":"RS","codigo_ibge":"4312179"},
+"97940000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Salvador das Missões","uf":"RS","codigo_ibge":"4316477"},
+"97945000":{"tipo_logradouro":"ESTRADA","logradouro":"REIS E WENZEL","complemento":"","bairro":"CARAGUATA","municipio":"Salvador das Missões","uf":"RS","codigo_ibge":"4316477"},
+"97950000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Guarani das Missões","uf":"RS","codigo_ibge":"4309506"},
+"97955000":{"tipo_logradouro":"ESTRADA","logradouro":"LINHA DO MEL","complemento":"","bairro":"PINHEIRO MACHADO","municipio":"Guarani das Missões","uf":"RS","codigo_ibge":"4309506"},
+"97957000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Guarani das Missões","uf":"RS","codigo_ibge":"4309506"},
+"97960000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Sete de Setembro","uf":"RS","codigo_ibge":"4320578"},
+"97970000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Roque Gonzales","uf":"RS","codigo_ibge":"4316303"},
+"97973000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Roque Gonzales","uf":"RS","codigo_ibge":"4316303"},
+"97980000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São Paulo das Missões","uf":"RS","codigo_ibge":"4319307"},
+"97980970":{"tipo_logradouro":"ESTRADA","logradouro":"RIO COMANDAI A SAO PAULO DAS M","complemento":"","bairro":"SANTA CECILIA","municipio":"São Paulo das Missões","uf":"RS","codigo_ibge":"4319307"}
+}

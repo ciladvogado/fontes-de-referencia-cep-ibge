@@ -1,0 +1,23 @@
+{
+"96600000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Canguçu","uf":"RS","codigo_ibge":"4304507"},
+"96600959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"LAGOA DOS PEREIRAS","municipio":"Canguçu","uf":"RS","codigo_ibge":"4304507"},
+"96600970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Canguçu","uf":"RS","codigo_ibge":"4304507"},
+"96600990":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Canguçu","uf":"RS","codigo_ibge":"4304507"},
+"96610000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Encruzilhada do Sul","uf":"RS","codigo_ibge":"4306908"},
+"96622000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Encruzilhada do Sul","uf":"RS","codigo_ibge":"4306908"},
+"96623000":{"tipo_logradouro":"ESTRADA","logradouro":"DO PINHEIRO","complemento":"","bairro":"PASSO DA RITA","municipio":"Encruzilhada do Sul","uf":"RS","codigo_ibge":"4306908"},
+"96635000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Amaral Ferrador","uf":"RS","codigo_ibge":"4300638"},
+"96635970":{"tipo_logradouro":"ESTRADA","logradouro":"ARROIO DO POTREIRO","complemento":"","bairro":"MORRO AGUDO","municipio":"Amaral Ferrador","uf":"RS","codigo_ibge":"4300638"},
+"96640000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Rio Pardo","uf":"RS","codigo_ibge":"4315701"},
+"96640959":{"tipo_logradouro":"ESTRADA","logradouro":"DOM MARCOS","complemento":"","bairro":"RIO PARDO","municipio":"Rio Pardo","uf":"RS","codigo_ibge":"4315701"},
+"96655000":{"tipo_logradouro":"CORREDOR","logradouro":"FAZENDA SANTA MARIA","complemento":"","bairro":"RIO PARDO","municipio":"Rio Pardo","uf":"RS","codigo_ibge":"4315701"},
+"96660000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"RIO PARDO","municipio":"Rio Pardo","uf":"RS","codigo_ibge":"4315701"},
+"96663000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"ALBARDAO","municipio":"Rio Pardo","uf":"RS","codigo_ibge":"4315701"},
+"96665000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Rio Pardo","uf":"RS","codigo_ibge":"4315701"},
+"96670000":{"tipo_logradouro":"CORREDOR","logradouro":"DO DEDEZINHO","complemento":"","bairro":"ESTRADA RIO PARDO CACHOEIRA","municipio":"Rio Pardo","uf":"RS","codigo_ibge":"4315701"},
+"96685000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Passo do Sobrado","uf":"RS","codigo_ibge":"4314076"},
+"96685959":{"tipo_logradouro":"CORREDOR","logradouro":"DOS QUEIROZ","complemento":"","bairro":"PASSO DA MANGUEIRA","municipio":"Passo do Sobrado","uf":"RS","codigo_ibge":"4314076"},
+"96690000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Pantano Grande","uf":"RS","codigo_ibge":"4313953"},
+"96692000":{"tipo_logradouro":"RODOVIA","logradouro":"BR-471","complemento":"","bairro":"LAGUAO","municipio":"Pantano Grande","uf":"RS","codigo_ibge":"4313953"},
+"96694000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Pantano Grande","uf":"RS","codigo_ibge":"4313953"}
+}

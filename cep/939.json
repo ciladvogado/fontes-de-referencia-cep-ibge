@@ -1,0 +1,16 @@
+{
+"93900000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Ivoti","uf":"RS","codigo_ibge":"4310801"},
+"93940000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Lindolfo Collor","uf":"RS","codigo_ibge":"4311627"},
+"93940970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"48 BAIXA","municipio":"Lindolfo Collor","uf":"RS","codigo_ibge":"4311627"},
+"93945000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Presidente Lucena","uf":"RS","codigo_ibge":"4315149"},
+"93945959":{"tipo_logradouro":"RUA","logradouro":"ALOISIO STEFFENS","complemento":"","bairro":"CENTRO","municipio":"Presidente Lucena","uf":"RS","codigo_ibge":"4315149"},
+"93945971":{"tipo_logradouro":"ESTRADA","logradouro":"PARA SAO JOSE DO HORTENCIO","complemento":"","bairro":"LINHA NOVA BAIXA","municipio":"Presidente Lucena","uf":"RS","codigo_ibge":"4315149"},
+"93950000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Dois Irmãos","uf":"RS","codigo_ibge":"4306403"},
+"93950959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Dois Irmãos","uf":"RS","codigo_ibge":"4306403"},
+"93990000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Morro Reuter","uf":"RS","codigo_ibge":"4312476"},
+"93990970":{"tipo_logradouro":"RUA","logradouro":"ARTHUR ALFREDO HOFFMEISTER","complemento":"","bairro":"MORRO REUTER","municipio":"Morro Reuter","uf":"RS","codigo_ibge":"4312476"},
+"93990990":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"PLANALTO","municipio":"Morro Reuter","uf":"RS","codigo_ibge":"4312476"},
+"93995000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Santa Maria do Herval","uf":"RS","codigo_ibge":"4316956"},
+"93995959":{"tipo_logradouro":"ESTRADA","logradouro":"WILLY FERNANDO SCHAUMLOEFFEL","complemento":"","bairro":"ALTO PADRE ETERNO","municipio":"Santa Maria do Herval","uf":"RS","codigo_ibge":"4316956"},
+"93995970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Santa Maria do Herval","uf":"RS","codigo_ibge":"4316956"}
+}
