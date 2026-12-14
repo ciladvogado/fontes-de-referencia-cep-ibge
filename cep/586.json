@@ -1,0 +1,20 @@
+{
+"58600000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Santa Luzia","uf":"PB","codigo_ibge":"2513406"},
+"58610000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São José do Sabugi","uf":"PB","codigo_ibge":"2514701"},
+"58620000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Várzea","uf":"PB","codigo_ibge":"2517100"},
+"58625000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São Mamede","uf":"PB","codigo_ibge":"2514909"},
+"58640000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Junco do Seridó","uf":"PB","codigo_ibge":"2507804"},
+"58640959":{"tipo_logradouro":"ESTRADA","logradouro":"DA CARNEIRA","complemento":"","bairro":"CARNEIRA","municipio":"Junco do Seridó","uf":"PB","codigo_ibge":"2507804"},
+"58650000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Salgadinho","uf":"PB","codigo_ibge":"2513000"},
+"58660000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Juazeirinho","uf":"PB","codigo_ibge":"2507705"},
+"58665000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Tenório","uf":"PB","codigo_ibge":"2516755"},
+"58670000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Gurjão","uf":"PB","codigo_ibge":"2506509"},
+"58675000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Santo André","uf":"PB","codigo_ibge":"2513851"},
+"58680000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Taperoá","uf":"PB","codigo_ibge":"2516508"},
+"58680959":{"tipo_logradouro":"ESTRADA","logradouro":"DE CAMARATUBA PARA JATOBA DA SERRA","complemento":"","bairro":"SITIO CAMARATUBA","municipio":"Taperoá","uf":"PB","codigo_ibge":"2516508"},
+"58685000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Assunção","uf":"PB","codigo_ibge":"2501351"},
+"58690000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Livramento","uf":"PB","codigo_ibge":"2508505"},
+"58695000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Desterro","uf":"PB","codigo_ibge":"2505402"},
+"58695959":{"tipo_logradouro":"ESTRADA","logradouro":"SITIO PEDRA DAGUA","complemento":"","bairro":"SITIO PEDRA DAGUA","municipio":"Desterro","uf":"PB","codigo_ibge":"2505402"},
+"58698000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cacimbas","uf":"PB","codigo_ibge":"2503555"}
+}
