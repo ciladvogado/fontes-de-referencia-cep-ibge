@@ -1,0 +1,16 @@
+{
+"08900000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Guararema","uf":"SP","codigo_ibge":"3518305"},
+"08900959":{"tipo_logradouro":"ESTRADA","logradouro":"SANTA CATARINA","complemento":"","bairro":"SANTA CATARINA","municipio":"Guararema","uf":"SP","codigo_ibge":"3518305"},
+"08900990":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Guararema","uf":"SP","codigo_ibge":"3518305"},
+"08900992":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Guararema","uf":"SP","codigo_ibge":"3518305"},
+"08940000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Biritiba Mirim","uf":"SP","codigo_ibge":"3506607"},
+"08940959":{"tipo_logradouro":"ESTRADA","logradouro":"ITAPANHAU","complemento":"","bairro":"BIRITIBA MIRIM","municipio":"Biritiba Mirim","uf":"SP","codigo_ibge":"3506607"},
+"08940970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"NOSSA SENHORA DOS REMEDIOS","municipio":"Biritiba Mirim","uf":"SP","codigo_ibge":"3506607"},
+"08940991":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Biritiba Mirim","uf":"SP","codigo_ibge":"3506607"},
+"08970000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Salesópolis","uf":"SP","codigo_ibge":"3545001"},
+"08970959":{"tipo_logradouro":"ESTRADA","logradouro":"DOUTOR DIAMANTINO","complemento":"","bairro":"NOSSA SENHORA DOS REMEDIOS","municipio":"Salesópolis","uf":"SP","codigo_ibge":"3545001"},
+"08970970":{"tipo_logradouro":"ESTRADA","logradouro":"DOUTOR DIAMANTINO","complemento":"","bairro":"NOSSA SENHORA DOS REMEDIOS","municipio":"Salesópolis","uf":"SP","codigo_ibge":"3545001"},
+"08970990":{"tipo_logradouro":"RUA","logradouro":"JAMBEIROS","complemento":"","bairro":"PARAITINGA","municipio":"Salesópolis","uf":"SP","codigo_ibge":"3545001"},
+"08970991":{"tipo_logradouro":"RUA","logradouro":"NESPERAS","complemento":"","bairro":"PARAITINGA","municipio":"Salesópolis","uf":"SP","codigo_ibge":"3545001"},
+"08980000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Salesópolis","uf":"SP","codigo_ibge":"3545001"}
+}
