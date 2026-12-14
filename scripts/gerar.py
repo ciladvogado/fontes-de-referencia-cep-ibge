@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Gera a tabela de CEP a partir do CNEFE 2022 (IBGE). Só biblioteca padrão.
+"""Gera a tabela de CEP a partir do CNEFE 2022 (IBGE). Requer pyarrow.
 
 Uso: python scripts/gerar.py
-Baixa um zip por UF, lê sem descompactar em disco e agrega por CEP.
-Números, complementos, coordenadas e nomes de estabelecimentos NÃO são publicados.
+Lê a tabela que o Ipea publica no GitHub a partir do CNEFE (os servidores de arquivos
+do IBGE não respondem aos computadores do GitHub Actions) e agrega por CEP.
+Números e coordenadas NÃO são publicados.
 """
 import csv
 import gzip
@@ -16,24 +17,26 @@ import sys
 import tempfile
 import time
 import urllib.request
-import zipfile
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import pyarrow.parquet as pq
+
 RAIZ = Path(__file__).resolve().parent.parent
-BASE = ("https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/"
-        "Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF/")
-MUNICIPIOS = "https://servicodados.ibge.gov.br/api/v1/localidades/municipios"
-UFS = {"11": "RO", "12": "AC", "13": "AM", "14": "RR", "15": "PA", "16": "AP", "17": "TO", "21": "MA",
-       "22": "PI", "23": "CE", "24": "RN", "25": "PB", "26": "PE", "27": "AL", "28": "SE", "29": "BA",
-       "31": "MG", "32": "ES", "33": "RJ", "35": "SP", "41": "PR", "42": "SC", "43": "RS", "50": "MS",
-       "51": "MT", "52": "GO", "53": "DF"}
+# Versão fixa e conferida por sha256. Projeto: https://github.com/ipea/padronizacao_cnefe
+FONTE = ("https://github.com/ipea/padronizacao_cnefe/releases/download/v0.5.0/"
+         "municipio_logradouro_cep_localidade.parquet")
+SHA256 = "fd0f43259b45e2e20ad3aaedd7f78a2f9301bcd2634eec0e2398b1260854b86e"
+MUNICIPIOS = ("https://raw.githubusercontent.com/ciladvogado/fontes-de-referencia/main/"
+              "municipios/municipios.json")
+TIPOS = {"RUA", "AVENIDA", "ESTRADA", "TRAVESSA", "RODOVIA", "ALAMEDA", "PRACA", "BECO", "VIELA", "RAMAL",
+         "ACESSO", "ENTRADA", "CAMINHO", "LINHA", "VICINAL", "PASSAGEM", "CORREDOR", "SERVIDAO", "VIA",
+         "QUADRA", "LADEIRA", "LARGO", "PASSARELA", "ESCADARIA", "PARQUE", "TRAVESSAO"}
 COLUNAS = ["cep", "tipo_logradouro", "logradouro", "complemento", "bairro", "municipio", "uf", "codigo_ibge"]
 # Rua e bairro só são preenchidos se concentrarem ao menos esta fração dos endereços do CEP.
 DOMINANTE = 0.8
-MINIMO_CEPS = 800_000  # o IBGE informa 931.499 CEPs no CNEFE
-NECESSARIAS = ["COD_MUNICIPIO", "CEP", "DSC_LOCALIDADE", "NOM_TIPO_SEGLOGR", "NOM_TITULO_SEGLOGR", "NOM_SEGLOGR"]
+MINIMO_CEPS = 900_000
 
 
 def abrir_url(url, tentativas=5):
@@ -56,46 +59,31 @@ def abrir_url(url, tentativas=5):
 
 def nomes_municipios():
     caminho = abrir_url(MUNICIPIOS)
-    corpo = caminho.read_bytes()
+    lista = json.loads(caminho.read_text("utf-8"))
     caminho.unlink()
-    if corpo[:2] == b"\x1f\x8b":
-        corpo = gzip.decompress(corpo)
-    return {str(m["id"]): m["nome"] for m in json.loads(corpo)}
+    return {m["codigo_ibge"]: (m["nome"], m["uf"]) for m in lista}
 
 
-def linhas_do_zip(caminho):
-    with zipfile.ZipFile(caminho) as z:
-        nome = next(n for n in z.namelist() if n.lower().endswith(".csv"))
-        with z.open(nome) as bruto:
-            for linha in bruto:
-                try:
-                    yield linha.decode("utf-8")
-                except UnicodeDecodeError:
-                    yield linha.decode("latin-1")
+def separar_tipo(logradouro):
+    tipo, _, nome = logradouro.partition(" ")
+    return (tipo, nome) if tipo in TIPOS and nome else ("", logradouro)
 
 
-def agregar(linhas):
+def agregar(caminho):
     """{cep: Counter((municipio, tipo, logradouro, bairro) -> endereços)}"""
-    leitor = csv.reader(linhas, delimiter=";")
-    cabecalho = [c.strip().lstrip("﻿").upper() for c in next(leitor)]
-    faltam = [c for c in NECESSARIAS if c not in cabecalho]
-    if faltam:
-        sys.exit(f"ABORTADO: colunas ausentes no CNEFE: {faltam}; encontradas: {cabecalho}")
-    im, ic, ib, it, itit, inome = (cabecalho.index(c) for c in NECESSARIAS)
-    ceps, vistos = {}, {}
-    for linha in leitor:
-        cep = linha[ic].strip()
-        if len(cep) != 8 or not cep.isdigit() or cep == "00000000":
-            continue
-        chave = (linha[im], linha[it], linha[itit], linha[inome], linha[ib])
-        limpa = vistos.get(chave)
-        if limpa is None:
-            municipio, tipo, titulo, nome, bairro = (" ".join(v.split()) for v in chave)
-            limpa = vistos[chave] = (municipio, tipo, " ".join(p for p in (titulo, nome) if p), bairro)
-        contador = ceps.get(cep)
-        if contador is None:
-            contador = ceps[cep] = Counter()
-        contador[limpa] += 1
+    ceps = {}
+    colunas = ["code_muni", "logradouro", "cep", "localidade", "n_casos"]
+    for lote in pq.ParquetFile(caminho).iter_batches(batch_size=200_000, columns=colunas):
+        for codigo, logradouro, cep, bairro, n in zip(*(lote.column(c).to_pylist() for c in colunas)):
+            cep = (cep or "").replace("-", "")
+            if not re.fullmatch(r"[0-9]{8}", cep) or cep == "00000000":
+                continue
+            tipo, nome = separar_tipo(" ".join((logradouro or "").split()))
+            chave = (str(codigo), tipo, nome, " ".join((bairro or "").split()))
+            contador = ceps.get(cep)
+            if contador is None:
+                contador = ceps[cep] = Counter()
+            contador[chave] += n
     return ceps
 
 
@@ -108,7 +96,7 @@ def dominante(contador, campos):
     return valor if n / sum(somas.values()) >= DOMINANTE else None
 
 
-def resumir(cep, contador, uf, municipios):
+def resumir(cep, contador, municipios):
     somas = Counter()
     for chave, n in contador.items():
         somas[chave[0]] += n
@@ -116,8 +104,9 @@ def resumir(cep, contador, uf, municipios):
     so_do_municipio = Counter({k: n for k, n in contador.items() if k[0] == codigo})
     tipo, logradouro = dominante(so_do_municipio, (1, 2)) or ("", "")
     bairro = (dominante(so_do_municipio, (3,)) or ("",))[0]
+    municipio, uf = municipios.get(codigo, ("", ""))
     return {"cep": cep, "tipo_logradouro": tipo, "logradouro": logradouro, "complemento": "",
-            "bairro": bairro, "municipio": municipios.get(codigo, ""), "uf": uf, "codigo_ibge": codigo}
+            "bairro": bairro, "municipio": municipio, "uf": uf, "codigo_ibge": codigo}
 
 
 def em_csv(linhas):
@@ -128,7 +117,7 @@ def em_csv(linhas):
     return saida.getvalue().encode("utf-8")
 
 
-def gravar(registros, falhas_municipio):
+def gravar(registros):
     """registros: {cep: linha}. Grava tudo só depois de validar."""
     linhas = [registros[c] for c in sorted(registros)]
     shutil.rmtree(RAIZ / "cep", ignore_errors=True)
@@ -142,13 +131,12 @@ def gravar(registros, falhas_municipio):
     completo = gzip.compress(em_csv(linhas), mtime=0)
     (RAIZ / "cep.csv.gz").write_bytes(completo)
     meta = {
-        "fonte": BASE,
-        "referencia": "CNEFE, Censo Demográfico 2022 (IBGE)",
+        "fonte": FONTE,
+        "referencia": "CNEFE, Censo Demográfico 2022 (IBGE), padronizado pelo Ipea (padronizacao_cnefe v0.5.0)",
         "gerado_em": datetime.now(timezone(timedelta(hours=-3))).strftime("%Y-%m-%d"),
         "total_ceps": len(linhas),
         "por_uf": dict(sorted(Counter(r["uf"] for r in linhas).items())),
         "com_logradouro": sum(1 for r in linhas if r["logradouro"]),
-        "sem_nome_de_municipio": falhas_municipio,
         "sha256_cep_csv_gz": hashlib.sha256(completo).hexdigest(),
     }
     (RAIZ / "metadata.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", "utf-8")
@@ -157,27 +145,18 @@ def gravar(registros, falhas_municipio):
 
 def main():
     municipios = nomes_municipios()
-    registros, peso = {}, {}
-    for codigo, uf in UFS.items():
-        caminho = abrir_url(f"{BASE}{codigo}_{uf}.zip")
-        ceps = agregar(linhas_do_zip(caminho))
-        caminho.unlink()
-        if not ceps:
-            sys.exit(f"ABORTADO: nenhum CEP em {uf}")
-        for cep, contador in ceps.items():
-            # CEP lançado em duas UFs (erro de coleta): vale a que tem mais endereços.
-            total = sum(contador.values())
-            if total > peso.get(cep, 0):
-                peso[cep] = total
-                registros[cep] = resumir(cep, contador, uf, municipios)
-        print(f"{uf}: {len(ceps)} CEPs", flush=True)
-
-    ruins = [c for c, r in registros.items() if not re.fullmatch(r"[0-9]{7}", r["codigo_ibge"])]
+    caminho = Path(sys.argv[1]) if len(sys.argv) > 1 else abrir_url(FONTE)
+    with open(caminho, "rb") as f:
+        if hashlib.file_digest(f, "sha256").hexdigest() != SHA256:
+            sys.exit("ABORTADO: o arquivo de origem não confere com o sha256 esperado")
+    registros = {cep: resumir(cep, c, municipios) for cep, c in agregar(caminho).items()}
+    ruins = [c for c, r in registros.items() if not r["municipio"]]
     if ruins:
-        sys.exit(f"ABORTADO: código IBGE inválido em {ruins[:10]}")
-    if len(registros) < MINIMO_CEPS:
-        sys.exit(f"ABORTADO: só {len(registros)} CEPs")
-    gravar(registros, sum(1 for r in registros.values() if not r["municipio"]))
+        sys.exit(f"ABORTADO: município desconhecido em {ruins[:10]}")
+    ufs = {r["uf"] for r in registros.values()}
+    if len(registros) < MINIMO_CEPS or len(ufs) != 27:
+        sys.exit(f"ABORTADO: {len(registros)} CEPs em {len(ufs)} UFs")
+    gravar(registros)
 
 
 if __name__ == "__main__":

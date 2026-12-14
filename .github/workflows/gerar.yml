@@ -1,6 +1,6 @@
 name: Gerar CEP
 
-# O CNEFE é um retrato do Censo 2022: rodar só quando o IBGE republicar os arquivos.
+# O CNEFE é um retrato do Censo 2022: rodar só quando houver nova versão da fonte.
 on:
   workflow_dispatch:
 
@@ -19,6 +19,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Instalar dependência
+        run: pip install pyarrow
 
       - name: Baixar e gerar
         run: python scripts/gerar.py
