@@ -1,0 +1,23 @@
+{
+"19200000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Pirapozinho","uf":"SP","codigo_ibge":"3539202"},
+"19208000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"CENTRO","municipio":"Pirapozinho","uf":"SP","codigo_ibge":"3539202"},
+"19210000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Tarabai","uf":"SP","codigo_ibge":"3553906"},
+"19220000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Narandiba","uf":"SP","codigo_ibge":"3532207"},
+"19220959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Narandiba","uf":"SP","codigo_ibge":"3532207"},
+"19230000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Estrela do Norte","uf":"SP","codigo_ibge":"3515301"},
+"19250000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Sandovalina","uf":"SP","codigo_ibge":"3545506"},
+"19250970":{"tipo_logradouro":"ESTRADA","logradouro":"ASSENTAMENTO GUARANI","complemento":"","bairro":"ASSENTAMENTO GUARANI","municipio":"Sandovalina","uf":"SP","codigo_ibge":"3545506"},
+"19250990":{"tipo_logradouro":"RUA","logradouro":"DAMASIO FERREIRA BENTO","complemento":"","bairro":"CENTRO","municipio":"Sandovalina","uf":"SP","codigo_ibge":"3545506"},
+"19260000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Mirante do Paranapanema","uf":"SP","codigo_ibge":"3530201"},
+"19260959":{"tipo_logradouro":"RUA","logradouro":"JOSE TEIXEIRA NASCIMENTO","complemento":"","bairro":"JARDIM FLORA","municipio":"Mirante do Paranapanema","uf":"SP","codigo_ibge":"3530201"},
+"19260990":{"tipo_logradouro":"","logradouro":"ASSENTAMENTO SANTO ANTONIO PELEGRINE","complemento":"","bairro":"ASSENTAMENTO SANTO ANTONIO PELLEGRINE","municipio":"Mirante do Paranapanema","uf":"SP","codigo_ibge":"3530201"},
+"19265000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Mirante do Paranapanema","uf":"SP","codigo_ibge":"3530201"},
+"19270000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Mirante do Paranapanema","uf":"SP","codigo_ibge":"3530201"},
+"19273000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Rosana","uf":"SP","codigo_ibge":"3544251"},
+"19274000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Rosana","uf":"SP","codigo_ibge":"3544251"},
+"19275000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Euclides da Cunha Paulista","uf":"SP","codigo_ibge":"3515350"},
+"19275970":{"tipo_logradouro":"ESTRADA","logradouro":"SANTA RITA","complemento":"","bairro":"ASSENTAMENTO SANTA RITA","municipio":"Euclides da Cunha Paulista","uf":"SP","codigo_ibge":"3515350"},
+"19275990":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"ASSENTAMENTO SANTA RITA","municipio":"Euclides da Cunha Paulista","uf":"SP","codigo_ibge":"3515350"},
+"19280000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Teodoro Sampaio","uf":"SP","codigo_ibge":"3554300"},
+"19295000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Teodoro Sampaio","uf":"SP","codigo_ibge":"3554300"}
+}

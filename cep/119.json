@@ -1,0 +1,21 @@
+{
+"11900000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Registro","uf":"SP","codigo_ibge":"3542602"},
+"11910000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Sete Barras","uf":"SP","codigo_ibge":"3551801"},
+"11910970":{"tipo_logradouro":"ESTRADA","logradouro":"GUAPIRUVU","complemento":"","bairro":"GUAPIRUVU","municipio":"Sete Barras","uf":"SP","codigo_ibge":"3551801"},
+"11910990":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Sete Barras","uf":"SP","codigo_ibge":"3551801"},
+"11920000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Iguape","uf":"SP","codigo_ibge":"3520301"},
+"11920990":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Iguape","uf":"SP","codigo_ibge":"3520301"},
+"11925000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Ilha Comprida","uf":"SP","codigo_ibge":"3520426"},
+"11930000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Pariquera-Açu","uf":"SP","codigo_ibge":"3536208"},
+"11930959":{"tipo_logradouro":"TRAVESSA","logradouro":"LARANJEIRINHA","complemento":"","bairro":"SIMBIUVA","municipio":"Pariquera-Açu","uf":"SP","codigo_ibge":"3536208"},
+"11940000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Jacupiranga","uf":"SP","codigo_ibge":"3524600"},
+"11940970":{"tipo_logradouro":"ESTRADA","logradouro":"PINDAUBA","complemento":"","bairro":"PINDAUBA","municipio":"Jacupiranga","uf":"SP","codigo_ibge":"3524600"},
+"11950000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cajati","uf":"SP","codigo_ibge":"3509254"},
+"11950994":{"tipo_logradouro":"","logradouro":"BAIRRO CORTESIAS","complemento":"","bairro":"CORTESIA","municipio":"Cajati","uf":"SP","codigo_ibge":"3509254"},
+"11955000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Barra do Turvo","uf":"SP","codigo_ibge":"3505401"},
+"11960000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Eldorado","uf":"SP","codigo_ibge":"3514809"},
+"11980000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"ELDORADO","municipio":"Eldorado","uf":"SP","codigo_ibge":"3514809"},
+"11990000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cananéia","uf":"SP","codigo_ibge":"3509908"},
+"11990971":{"tipo_logradouro":"ESTRADA","logradouro":"EX COLONIA SP-193","complemento":"","bairro":"CANANEIA","municipio":"Cananéia","uf":"SP","codigo_ibge":"3509908"},
+"11995000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cananéia","uf":"SP","codigo_ibge":"3509908"}
+}
