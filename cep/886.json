@@ -1,0 +1,15 @@
+{
+"88600000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São Joaquim","uf":"SC","codigo_ibge":"4216503"},
+"88600959":{"tipo_logradouro":"ESTRADA","logradouro":"VARZEA SAO SEBASTIAO","complemento":"","bairro":"SAO SEBASTIAO DA VARZEA","municipio":"São Joaquim","uf":"SC","codigo_ibge":"4216503"},
+"88610000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São Joaquim","uf":"SC","codigo_ibge":"4216503"},
+"88625000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Urupema","uf":"SC","codigo_ibge":"4218954"},
+"88625959":{"tipo_logradouro":"RODOVIA","logradouro":"SC-370","complemento":"","bairro":"","municipio":"Urupema","uf":"SC","codigo_ibge":"4218954"},
+"88640000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Bom Jardim da Serra","uf":"SC","codigo_ibge":"4202503"},
+"88650000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Urubici","uf":"SC","codigo_ibge":"4218905"},
+"88655000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Urubici","uf":"SC","codigo_ibge":"4218905"},
+"88658000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Rio Rufino","uf":"SC","codigo_ibge":"4215059"},
+"88658959":{"tipo_logradouro":"ESTRADA","logradouro":"RIO DO TIGRE 1","complemento":"","bairro":"RIO DO TIGRE","municipio":"Rio Rufino","uf":"SC","codigo_ibge":"4215059"},
+"88680000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Bom Retiro","uf":"SC","codigo_ibge":"4202602"},
+"88680990":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Bom Retiro","uf":"SC","codigo_ibge":"4202602"},
+"88688000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Bom Retiro","uf":"SC","codigo_ibge":"4202602"}
+}

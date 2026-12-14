@@ -1,0 +1,23 @@
+{
+"88200000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Tijucas","uf":"SC","codigo_ibge":"4218004"},
+"88210000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Porto Belo","uf":"SC","codigo_ibge":"4213500"},
+"88210959":{"tipo_logradouro":"ESTRADA","logradouro":"GERAL DO SERTAO","complemento":"","bairro":"SERTAO TROMBUDO","municipio":"Porto Belo","uf":"SC","codigo_ibge":"4213500"},
+"88210970":{"tipo_logradouro":"ESTRADA","logradouro":"GERAL DO SERTAO","complemento":"","bairro":"SERTAO TROMBUDO","municipio":"Porto Belo","uf":"SC","codigo_ibge":"4213500"},
+"88215000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Bombinhas","uf":"SC","codigo_ibge":"4202453"},
+"88220000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Itapema","uf":"SC","codigo_ibge":"4208302"},
+"88220959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"AREAL","municipio":"Itapema","uf":"SC","codigo_ibge":"4208302"},
+"88220970":{"tipo_logradouro":"AVENIDA","logradouro":"NEREU RAMOS","complemento":"","bairro":"MEIA PRAIA","municipio":"Itapema","uf":"SC","codigo_ibge":"4208302"},
+"88220971":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"AREAL","municipio":"Itapema","uf":"SC","codigo_ibge":"4208302"},
+"88220972":{"tipo_logradouro":"RUA","logradouro":"802","complemento":"","bairro":"CASA BRANCA","municipio":"Itapema","uf":"SC","codigo_ibge":"4208302"},
+"88230000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Canelinha","uf":"SC","codigo_ibge":"4203709"},
+"88230990":{"tipo_logradouro":"RUA","logradouro":"INACIA REIS","complemento":"","bairro":"COBRE","municipio":"Canelinha","uf":"SC","codigo_ibge":"4203709"},
+"88240000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"São João Batista","uf":"SC","codigo_ibge":"4216305"},
+"88245000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"TIGIPIO","municipio":"São João Batista","uf":"SC","codigo_ibge":"4216305"},
+"88260000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Major Gercino","uf":"SC","codigo_ibge":"4210209"},
+"88265000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Major Gercino","uf":"SC","codigo_ibge":"4210209"},
+"88268000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Major Gercino","uf":"SC","codigo_ibge":"4210209"},
+"88270000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Nova Trento","uf":"SC","codigo_ibge":"4211504"},
+"88275000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Nova Trento","uf":"SC","codigo_ibge":"4211504"},
+"88280000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"MORRO DA ONCA","municipio":"Nova Trento","uf":"SC","codigo_ibge":"4211504"},
+"88295000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Botuverá","uf":"SC","codigo_ibge":"4202701"}
+}

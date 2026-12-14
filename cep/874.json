@@ -1,0 +1,19 @@
+{
+"87400000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cruzeiro do Oeste","uf":"PR","codigo_ibge":"4106605"},
+"87408000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"SAO SILVESTRE","municipio":"Cruzeiro do Oeste","uf":"PR","codigo_ibge":"4106605"},
+"87430000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Tapejara","uf":"PR","codigo_ibge":"4126801"},
+"87450000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Tuneiras do Oeste","uf":"PR","codigo_ibge":"4127908"},
+"87450959":{"tipo_logradouro":"ESTRADA","logradouro":"PONTE PRETA","complemento":"","bairro":"TUNEIRAS DO OESTE","municipio":"Tuneiras do Oeste","uf":"PR","codigo_ibge":"4127908"},
+"87455000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Tuneiras do Oeste","uf":"PR","codigo_ibge":"4127908"},
+"87458000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"MARABA","municipio":"Tuneiras do Oeste","uf":"PR","codigo_ibge":"4127908"},
+"87470000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Mariluz","uf":"PR","codigo_ibge":"4115101"},
+"87470959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Mariluz","uf":"PR","codigo_ibge":"4115101"},
+"87470970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Mariluz","uf":"PR","codigo_ibge":"4115101"},
+"87475000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Mariluz","uf":"PR","codigo_ibge":"4115101"},
+"87480000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Maria Helena","uf":"PR","codigo_ibge":"4114708"},
+"87483000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Maria Helena","uf":"PR","codigo_ibge":"4114708"},
+"87485000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Douradina","uf":"PR","codigo_ibge":"4107256"},
+"87485900":{"tipo_logradouro":"RODOVIA","logradouro":"VILA FORMOSA DOURADINA","complemento":"","bairro":"AGUA DA PEROBA","municipio":"Douradina","uf":"PR","codigo_ibge":"4107256"},
+"87490000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Nova Olímpia","uf":"PR","codigo_ibge":"4117206"},
+"87490970":{"tipo_logradouro":"ESTRADA","logradouro":"AGUA DA TABOCA","complemento":"","bairro":"ZONA RURAL","municipio":"Nova Olímpia","uf":"PR","codigo_ibge":"4117206"}
+}

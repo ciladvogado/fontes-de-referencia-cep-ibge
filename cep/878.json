@@ -1,0 +1,19 @@
+{
+"87800000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Rondon","uf":"PR","codigo_ibge":"4122602"},
+"87805000":{"tipo_logradouro":"RUA","logradouro":"SAO JOSE","complemento":"","bairro":"BOA VISTA","municipio":"Rondon","uf":"PR","codigo_ibge":"4122602"},
+"87810000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Guaporema","uf":"PR","codigo_ibge":"4109104"},
+"87820000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cidade Gaúcha","uf":"PR","codigo_ibge":"4105607"},
+"87830000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Tapira","uf":"PR","codigo_ibge":"4126900"},
+"87840000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Mirador","uf":"PR","codigo_ibge":"4115903"},
+"87850000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Amaporã","uf":"PR","codigo_ibge":"4100905"},
+"87850959":{"tipo_logradouro":"","logradouro":"FAZENDA SANTA MARIA","complemento":"","bairro":"FAZENDA SANTA MARIA","municipio":"Amaporã","uf":"PR","codigo_ibge":"4100905"},
+"87850970":{"tipo_logradouro":"ESTRADA","logradouro":"AMAPORA PLANALTINA","complemento":"","bairro":"ASSENTAMENTO SUMATRA","municipio":"Amaporã","uf":"PR","codigo_ibge":"4100905"},
+"87855000":{"tipo_logradouro":"RUA","logradouro":"PARANAGUA","complemento":"","bairro":"NORDESTINA","municipio":"Amaporã","uf":"PR","codigo_ibge":"4100905"},
+"87860000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Planaltina do Paraná","uf":"PR","codigo_ibge":"4119707"},
+"87870000":{"tipo_logradouro":"","logradouro":"COLONIA FAZENDA SANTA ANA","complemento":"","bairro":"BANHADO","municipio":"Planaltina do Paraná","uf":"PR","codigo_ibge":"4119707"},
+"87880000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"CENTRO","municipio":"Guairaçá","uf":"PR","codigo_ibge":"4108908"},
+"87890000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Terra Rica","uf":"PR","codigo_ibge":"4127304"},
+"87890959":{"tipo_logradouro":"RUA","logradouro":"SETE DE SETEMBRO","complemento":"","bairro":"CENTRO","municipio":"Terra Rica","uf":"PR","codigo_ibge":"4127304"},
+"87895000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Terra Rica","uf":"PR","codigo_ibge":"4127304"},
+"87895990":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Terra Rica","uf":"PR","codigo_ibge":"4127304"}
+}

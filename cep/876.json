@@ -1,0 +1,14 @@
+{
+"87600000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Nova Esperança","uf":"PR","codigo_ibge":"4116901"},
+"87610000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"CENTRO","municipio":"Nova Esperança","uf":"PR","codigo_ibge":"4116901"},
+"87620000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Nova Esperança","uf":"PR","codigo_ibge":"4116901"},
+"87630000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Atalaia","uf":"PR","codigo_ibge":"4102208"},
+"87630970":{"tipo_logradouro":"ESTRADA","logradouro":"CAICARA","complemento":"","bairro":"ESTRADA CAICARA","municipio":"Atalaia","uf":"PR","codigo_ibge":"4102208"},
+"87640000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Uniflor","uf":"PR","codigo_ibge":"4128302"},
+"87640970":{"tipo_logradouro":"ESTRADA","logradouro":"UNIFLOR","complemento":"","bairro":"GUARANI","municipio":"Uniflor","uf":"PR","codigo_ibge":"4128302"},
+"87650000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cruzeiro do Sul","uf":"PR","codigo_ibge":"4106704"},
+"87660000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Paranacity","uf":"PR","codigo_ibge":"4118105"},
+"87670000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"CENTRO","municipio":"Inajá","uf":"PR","codigo_ibge":"4110300"},
+"87680000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Paranapoema","uf":"PR","codigo_ibge":"4118303"},
+"87690000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Jardim Olinda","uf":"PR","codigo_ibge":"4112603"}
+}
