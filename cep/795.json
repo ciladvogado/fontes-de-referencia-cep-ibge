@@ -1,0 +1,20 @@
+{
+"79500000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Paranaíba","uf":"MS","codigo_ibge":"5006309"},
+"79504000":{"tipo_logradouro":"RODOVIA","logradouro":"BR-483","complemento":"","bairro":"BARREIRO","municipio":"Paranaíba","uf":"MS","codigo_ibge":"5006309"},
+"79512000":{"tipo_logradouro":"","logradouro":"SITIO SAO JORGE","complemento":"","bairro":"FAZENDA BRASILIA","municipio":"Paranaíba","uf":"MS","codigo_ibge":"5006309"},
+"79530000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Alcinópolis","uf":"MS","codigo_ibge":"5000252"},
+"79530970":{"tipo_logradouro":"RODOVIA","logradouro":"BR-359","complemento":"","bairro":"","municipio":"Alcinópolis","uf":"MS","codigo_ibge":"5000252"},
+"79540000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Cassilândia","uf":"MS","codigo_ibge":"5002902"},
+"79542000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"INDAIA DO SUL","municipio":"Cassilândia","uf":"MS","codigo_ibge":"5002902"},
+"79550000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Costa Rica","uf":"MS","codigo_ibge":"5003256"},
+"79554000":{"tipo_logradouro":"RUA","logradouro":"DOMINGOS JUSTINO RIBEIRO","complemento":"","bairro":"CAPELA","municipio":"Costa Rica","uf":"MS","codigo_ibge":"5003256"},
+"79556000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Paraíso das Águas","uf":"MS","codigo_ibge":"5006275"},
+"79560000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Chapadão do Sul","uf":"MS","codigo_ibge":"5002951"},
+"79560970":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Chapadão do Sul","uf":"MS","codigo_ibge":"5002951"},
+"79570000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Aparecida do Taboado","uf":"MS","codigo_ibge":"5001003"},
+"79580000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Inocência","uf":"MS","codigo_ibge":"5004403"},
+"79584000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"ASSENTAMENTO SERRA","municipio":"Inocência","uf":"MS","codigo_ibge":"5004403"},
+"79586000":{"tipo_logradouro":"","logradouro":"FAZENDA SERRINHA","complemento":"","bairro":"ANTIGA UNIAO","municipio":"Inocência","uf":"MS","codigo_ibge":"5004403"},
+"79590000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Selvíria","uf":"MS","codigo_ibge":"5007802"},
+"79590959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Selvíria","uf":"MS","codigo_ibge":"5007802"}
+}
