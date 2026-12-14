@@ -1,0 +1,45 @@
+name: Gerar CEP
+
+# O CNEFE é um retrato do Censo 2022: rodar só quando o IBGE republicar os arquivos.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Baixar e gerar
+        run: python scripts/gerar.py
+
+      - name: Commit e tag
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A cep cep.csv.gz metadata.json
+          # metadata.json muda a data a cada execução: só conta mudança nos dados.
+          if git diff --cached --quiet -- cep cep.csv.gz; then
+            echo "Sem mudanças."
+            exit 0
+          fi
+          DATA=$(TZ=America/Sao_Paulo date +%F)
+          git commit -m "Atualiza CEP: $DATA"
+          TAG="$DATA"
+          N=2
+          while git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; do
+            TAG="$DATA.$N"
+            N=$((N+1))
+          done
+          git tag "$TAG"
+          git push --atomic origin HEAD "refs/tags/$TAG"
