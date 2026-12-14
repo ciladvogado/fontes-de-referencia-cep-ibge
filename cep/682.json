@@ -1,0 +1,20 @@
+{
+"68200000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Alenquer","uf":"PA","codigo_ibge":"1500404"},
+"68200959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Alenquer","uf":"PA","codigo_ibge":"1500404"},
+"68200970":{"tipo_logradouro":"RAMAL","logradouro":"MACARANDUBA","complemento":"","bairro":"MACARANDUBA","municipio":"Alenquer","uf":"PA","codigo_ibge":"1500404"},
+"68210000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Curuá","uf":"PA","codigo_ibge":"1502855"},
+"68220000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Monte Alegre","uf":"PA","codigo_ibge":"1504802"},
+"68230000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Almeirim","uf":"PA","codigo_ibge":"1500503"},
+"68235000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Almeirim","uf":"PA","codigo_ibge":"1500503"},
+"68240000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Almeirim","uf":"PA","codigo_ibge":"1500503"},
+"68250000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Óbidos","uf":"PA","codigo_ibge":"1505106"},
+"68260000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Óbidos","uf":"PA","codigo_ibge":"1505106"},
+"68269810":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Óbidos","uf":"PA","codigo_ibge":"1505106"},
+"68270000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Oriximiná","uf":"PA","codigo_ibge":"1505304"},
+"68275000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Oriximiná","uf":"PA","codigo_ibge":"1505304"},
+"68279810":{"tipo_logradouro":"","logradouro":"CABECEIRA DA SERRA","complemento":"","bairro":"COMUNIDADE QUILOMBOLA SERRINHA","municipio":"Oriximiná","uf":"PA","codigo_ibge":"1505304"},
+"68280000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Faro","uf":"PA","codigo_ibge":"1503002"},
+"68285000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Terra Santa","uf":"PA","codigo_ibge":"1507979"},
+"68285959":{"tipo_logradouro":"","logradouro":"COMUNIDADE DO URUPANA","complemento":"","bairro":"URUPANA","municipio":"Terra Santa","uf":"PA","codigo_ibge":"1507979"},
+"68285970":{"tipo_logradouro":"","logradouro":"VARZEA CISARA","complemento":"","bairro":"XIACA GRANDE","municipio":"Terra Santa","uf":"PA","codigo_ibge":"1507979"}
+}

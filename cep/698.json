@@ -1,0 +1,23 @@
+{
+"69800000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Humaitá","uf":"AM","codigo_ibge":"1301704"},
+"69819810":{"tipo_logradouro":"RODOVIA","logradouro":"BR-230","complemento":"","bairro":"","municipio":"Humaitá","uf":"AM","codigo_ibge":"1301704"},
+"69820000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Canutama","uf":"AM","codigo_ibge":"1300904"},
+"69820959":{"tipo_logradouro":"ESTRADA","logradouro":"BR-319","complemento":"","bairro":"AGROVILA SANTA MARIA","municipio":"Canutama","uf":"AM","codigo_ibge":"1300904"},
+"69829810":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"RAMAL","municipio":"Canutama","uf":"AM","codigo_ibge":"1300904"},
+"69830000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Lábrea","uf":"AM","codigo_ibge":"1302405"},
+"69830959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Lábrea","uf":"AM","codigo_ibge":"1302405"},
+"69830970":{"tipo_logradouro":"","logradouro":"PRAIA DO PIRAO","complemento":"","bairro":"PRAIA DO PIRAO","municipio":"Lábrea","uf":"AM","codigo_ibge":"1302405"},
+"69849810":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Lábrea","uf":"AM","codigo_ibge":"1302405"},
+"69850000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Boca do Acre","uf":"AM","codigo_ibge":"1300706"},
+"69850959":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Boca do Acre","uf":"AM","codigo_ibge":"1300706"},
+"69850970":{"tipo_logradouro":"RAMAL","logradouro":"PIRAPORA","complemento":"","bairro":"RIO ACRE PIRA PORA","municipio":"Boca do Acre","uf":"AM","codigo_ibge":"1300706"},
+"69855000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Boca do Acre","uf":"AM","codigo_ibge":"1300706"},
+"69859800":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Boca do Acre","uf":"AM","codigo_ibge":"1300706"},
+"69860000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Pauini","uf":"AM","codigo_ibge":"1303502"},
+"69860959":{"tipo_logradouro":"","logradouro":"RIO PAUINI","complemento":"","bairro":"","municipio":"Pauini","uf":"AM","codigo_ibge":"1303502"},
+"69860970":{"tipo_logradouro":"","logradouro":"RIO PAUINI","complemento":"","bairro":"SERINGAL GRANDE ORIENTE","municipio":"Pauini","uf":"AM","codigo_ibge":"1303502"},
+"69870000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Envira","uf":"AM","codigo_ibge":"1301506"},
+"69880000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Eirunepé","uf":"AM","codigo_ibge":"1301407"},
+"69890000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Ipixuna","uf":"AM","codigo_ibge":"1301803"},
+"69895000":{"tipo_logradouro":"","logradouro":"","complemento":"","bairro":"","municipio":"Guajará","uf":"AM","codigo_ibge":"1301654"}
+}
